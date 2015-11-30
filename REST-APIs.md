@@ -46,7 +46,7 @@ Curl example:
 
 Method: Post
 
-URL: <https://api.algohub.org/password/change
+URL: <https://api.algohub.org/password/change>
 
     curl -i -H "Content-Type: application/json" -H "X-Auth-Token: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzb3VsbWFjaGluZSIsImV4cCI6MTQ0OTA0MTg0NSwicGFzIjoiN25KSjZ6Z1MifQ.2F7Sv_zfOoH-msWTmkrNN58jgBxtAfhwUC-ABZsBTc15SqYtAJgaVWYRaWLW8ofamvKCSymsj1ZfOPRG6Jan5Q" -X POST -d 'soul123456' http://api.algohub.org/password/change
 
@@ -64,7 +64,7 @@ Curl example:
 
 Method: Get
 
-URL: <https://api.algohub.org/user/username
+URL: <https://api.algohub.org/user/username>
 
 Curl example:
 
